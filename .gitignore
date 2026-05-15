@@ -1,0 +1,4 @@
+app/src/main/assets/files.tar.gz
+*.apk
+build/
+.gradle/
